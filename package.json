@@ -1,0 +1,12 @@
+{
+  "name": "tic-tac-toe-promo",
+  "version": "1.0.0",
+  "description": "Крестики-нолики с промокодами и Telegram уведомлениями",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

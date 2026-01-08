@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крестики-нолики ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-decoration">
+        <div class="flower flower-1">✿</div>
+        <div class="flower flower-2">❀</div>
+        <div class="flower flower-3">✿</div>
+        <div class="flower flower-4">❀</div>
+        <div class="flower flower-5">✿</div>
+        <div class="flower flower-6">❀</div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Крестики-нолики</h1>
+            <p class="subtitle">Испытайте удачу и выиграйте промокод на скидку!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="player-info">
+                <span class="player-symbol you">♡</span>
+                <span class="player-label">Вы</span>
+            </div>
+            <div class="vs">vs</div>
+            <div class="player-info">
+                <span class="player-symbol computer">✦</span>
+                <span class="player-label">Компьютер</span>
+            </div>
+        </div>
+
+        <div class="status-container">
+            <p class="status" id="status">Ваш ход, милая! 💫</p>
+        </div>
+
+        <div class="game-board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <button class="restart-btn" id="restartBtn">
+            <span class="btn-icon">🌸</span>
+            Начать заново
+        </button>
+
+        <!-- Модальное окно победы -->
+        <div class="modal-overlay" id="winModal">
+            <div class="modal win-modal">
+                <div class="modal-decoration">🎀</div>
+                <h2 class="modal-title">Поздравляем! 🎉</h2>
+                <p class="modal-text">Вы победили!</p>
+                <div class="promo-container">
+                    <p class="promo-label">Ваш промокод на скидку:</p>
+                    <div class="promo-code" id="promoCode"></div>
+                    <button class="copy-btn" id="copyBtn">
+                        <span>📋</span> Скопировать
+                    </button>
+                </div>
+                <button class="modal-btn" id="winPlayAgain">
+                    <span>🌷</span> Сыграть ещё раз
+                </button>
+            </div>
+        </div>
+
+        <!-- Модальное окно поражения -->
+        <div class="modal-overlay" id="loseModal">
+            <div class="modal lose-modal">
+                <div class="modal-decoration">💜</div>
+                <h2 class="modal-title">Не расстраивайтесь!</h2>
+                <p class="modal-text">В этот раз победил компьютер, но удача обязательно улыбнётся вам в следующий раз!</p>
+                <button class="modal-btn" id="losePlayAgain">
+                    <span>🌸</span> Попробовать снова
+                </button>
+            </div>
+        </div>
+
+        <!-- Модальное окно ничьей -->
+        <div class="modal-overlay" id="drawModal">
+            <div class="modal draw-modal">
+                <div class="modal-decoration">🤝</div>
+                <h2 class="modal-title">Ничья!</h2>
+                <p class="modal-text">Отличная игра! Попробуйте ещё раз, чтобы выиграть промокод!</p>
+                <button class="modal-btn" id="drawPlayAgain">
+                    <span>✨</span> Сыграть ещё раз
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Сделано с 💕 специально для вас</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
