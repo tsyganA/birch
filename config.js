@@ -2,12 +2,12 @@
 // Замените значения на свои данные
 
 const TELEGRAM_CONFIG = {
-    // Токен бота, полученный от @BotFather
-    BOT_TOKEN: '7826739052:AAFWqb1KfD614f4d9l1oVVm8UnDjv2eV3r0',
-    
-    // ID чата для отправки сообщений
-    // Узнать можно: напишите боту, затем откройте https://api.telegram.org/bot<YOUR_TOKEN>/getUpdates
-    CHAT_ID: '907158772'
+  // Токен бота, полученный от @BotFather
+  BOT_TOKEN: '7826739052:AAFWqb1KfD614f4d9l1oVVm8UnDjv2eV3r0',
+  
+  // ID чата для отправки сообщений
+  // Узнать можно: напишите боту, затем откройте https://api.telegram.org/bot<YOUR_TOKEN>/getUpdates
+  CHAT_ID: '907158772'
 };
 
 // Инструкция по настройке:
